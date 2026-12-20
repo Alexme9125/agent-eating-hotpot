@@ -42,3 +42,7 @@ docker compose up --build
 - 许愿池被赢空则本盘结束；满 24 次发牌则摊掉一半。
 
 本游戏仅为计分娱乐，Tokens 不是真实货币。
+
+## 许可证
+
+本项目采用 [GNU GPL v3（GPL-3.0-only）](LICENSE)。
